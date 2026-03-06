@@ -1,0 +1,105 @@
+{
+  "members": [
+    {
+      "id": 1,
+      "name": "Elin",
+      "category": "frontend-dev"
+    },
+    {
+      "id": 2,
+      "name": "Anna",
+      "category": "backend-dev"
+    },
+    {
+      "id": 3,
+      "name": "Lina",
+      "category": "UX"
+    },
+    {
+      "id": 4,
+      "name": "Emma",
+      "category": "frontend-dev"
+    },
+    {
+      "id": 5,
+      "name": "Hanna",
+      "category": "frontend-dev"
+    },
+    {
+      "id": 6,
+      "name": "Ulf",
+      "category": "frontend-dev"
+    },
+    {
+      "id": 7,
+      "name": "Patric",
+      "category": "backend-dev"
+    },
+    {
+      "id": 8,
+      "name": "Bob",
+      "category": "UX"
+    },
+    {
+      "id": 9,
+      "name": "Alex",
+      "category": "frontend-dev"
+    }
+  ],
+  "assignments": [
+    {
+      "id": 1,
+      "title": "Change color",
+      "description": "Update background color",
+      "category": "UX",
+      "status": "new",
+      "assignedto": null,
+      "timestamp": "2026-03-03T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Add button",
+      "description": "Create a clickable button",
+      "category": "frontend-dev",
+      "status": "doing",
+      "assignedto": "Elin",
+      "timestamp": "2026-03-03T11:00:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Save data",
+      "description": "Store input in file",
+      "category": "backend-dev",
+      "status": "done",
+      "assignedto": "Anna",
+      "timestamp": "2026-03-03T09:30:00Z"
+    },
+    {
+      "id": 4,
+      "title": "Form layout",
+      "description": "Arrange input fields",
+      "category": "UX",
+      "status": "doing",
+      "assignedto": "Lina",
+      "timestamp": "2026-03-02T15:00:00Z"
+    },
+    {
+      "id": 5,
+      "title": "Show message",
+      "description": "Display alert when clicked",
+      "category": "frontend-dev",
+      "status": "done",
+      "assignedto": "Elin",
+      "timestamp": "2026-03-02T16:00:00Z"
+    },
+    {
+      "id": 6,
+      "title": "API endpoints",
+      "description": "Create REST API for tasks",
+      "category": "backend-dev",
+      "status": "done",
+      "assignedto": "Anna",
+      "timestamp": "2026-03-01T10:30:00Z"
+    }
+  ]
+}
